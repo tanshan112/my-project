@@ -1,0 +1,77 @@
+<view class="container-frame">
+  
+  <view class="header-card">
+    <view class="decoration-circle"></view>
+    
+    <view class="user-info-row">
+      <view class="avatar-container">
+        <image class="user-icon" src="user_icon.png" mode="aspectFit"></image> 
+      </view>
+      <view class="text-column">
+        <text class="username">小橙用户</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="order-status-grid">
+    <view class="status-item">
+      <text class="number">3</text>
+      <text class="text">待付款</text>
+    </view>
+    <view class="status-item">
+      <text class="number">2</text>
+      <text class="text">待发货</text>
+    </view>
+    <view class="status-item">
+      <text class="number">5</text>
+      <text class="text">待收货</text>
+    </view>
+    <view class="status-item">
+      <text class="number">12</text>
+      <text class="text">已完成</text>
+    </view>
+  </view>
+
+  <view class="menu-list">
+    <view class="menu-item">
+      <view class="icon-container order-icon-bg">
+        <image class="menu-icon" src="order_icon.png" mode="aspectFit"></image>
+      </view>
+      <text class="menu-text">我的订单</text>
+      <view class="arrow"></view>
+    </view>
+
+    <view class="menu-item">
+      <view class="icon-container guide-icon-bg">
+        <image class="menu-icon" src="guide_icon.png" mode="aspectFit"></image>
+      </view>
+      <text class="menu-text">使用指南</text>
+      <view class="arrow"></view>
+    </view>
+
+    <view class="menu-item">
+      <view class="icon-container service-icon-bg">
+        <image class="menu-icon" src="service_icon.png" mode="aspectFit"></image>
+      </view>
+      <text class="menu-text">联系客服</text>
+      <view class="arrow"></view>
+    </view>
+
+    <view class="menu-item">
+      <view class="icon-container coupon-icon-bg">
+        <image class="menu-icon" src="coupon_icon.png" mode="aspectFit"></image>
+      </view>
+      <text class="menu-text">卡券管理</text>
+      <view class="arrow"></view>
+    </view>
+
+    <view class="menu-item logout-item">
+      <view class="icon-container logout-icon-bg">
+        <image class="menu-icon" src="logout_icon.png" mode="aspectFit"></image>
+      </view>
+      <text class="menu-text orange-text">退出登录</text>
+      <view class="arrow"></view>
+    </view>
+  </view>
+
+</view>

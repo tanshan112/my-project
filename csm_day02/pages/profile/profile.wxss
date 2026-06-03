@@ -1,0 +1,206 @@
+page {
+  background-color: #f7f7f7;
+  font-family: Arial, sans-serif;
+}
+
+.container-frame {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+.header-card {
+  height: 130px; 
+  background-color: #ff5e00;
+  position: relative;
+  padding: 30px 20px 20px; 
+  box-sizing: border-box;
+  overflow: hidden; 
+  margin-top: -1px; 
+  border-top: 1px solid #ff5e00; 
+}
+
+.decoration-circle {
+  position: absolute;
+  top: -30px;
+  right: -30px;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.user-info-row {
+  display: flex;
+  align-items: center;
+}
+
+/* 缩小头像容器 */
+.avatar-container {
+  width: 50px; /* 原为 60px */
+  height: 50px; /* 原为 60px */
+  border-radius: 50%;
+  background-color: #d1d1d1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 缩小默认用户图标 */
+.user-icon {
+  width: 24px; /* 原为 30px */
+  height: 24px; /* 原为 30px */
+  background: url('/path/to/grey-user-icon.png') no-repeat center;
+  background-size: cover;
+  display: block;
+}
+
+.text-column {
+  margin-left: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+.username {
+  color: #fff;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.phone {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.order-status-grid {
+  margin: 10px;
+  padding: 10px;
+  background-color: #fff;
+  border: 1px solid #f0f0f0;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.status-item {
+  text-align: center;
+}
+
+.status-item .number {
+  color: #333;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.status-item .text {
+  color: #888;
+  font-size: 12px;
+  margin-top: 5px;
+  display: block;
+}
+
+.menu-list {
+  margin: 10px;
+  background-color: #fff;
+  border-radius: 8px;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  border-bottom: 1px solid #f7f7f7;
+}
+
+.menu-item:last-child {
+  border-bottom: none;
+}
+
+/* 缩小菜单列表的彩色图标背景块 */
+.icon-container {
+  width: 32px; /* 原为 40px */
+  height: 32px; /* 原为 40px */
+  border-radius: 6px; /* 相应调整圆角 */
+  margin-right: 12px; /* 稍微缩短与文字的间距 */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 配合 <image> 标签使用的列表图标尺寸控制 */
+.menu-icon {
+  width: 18px;
+  height: 18px;
+  display: block;
+}
+
+
+
+.menu-text {
+  flex: 1;
+  color: #333;
+  font-size: 14px;
+}
+
+/* 缩小右侧箭头 */
+.arrow {
+  width: 8px; /* 原为 10px */
+  height: 8px; /* 原为 10px */
+  background: url('/path/to/arrow.png') no-repeat center;
+  background-size: cover;
+}
+
+.logout-item .menu-text.orange-text {
+  color: #ff5e00;
+}
+
+.tab-bar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 50px;
+  background-color: #fff;
+  display: flex;
+  border-top: 1px solid #f0f0f0;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.tab-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.tab-text {
+  font-size: 10px;
+  margin-top: 3px;
+}
+
+/* 缩小底部导航栏的首页图标 */
+.home-icon {
+  width: 18px; /* 原为 20px */
+  height: 18px; /* 原为 20px */
+  background: url('/path/to/home-icon.png') no-repeat center;
+  background-size: cover;
+}
+
+/* 缩小底部导航栏的个人中心图标 */
+.user-icon-tab {
+  width: 18px; /* 原为 20px */
+  height: 18px; /* 原为 20px */
+  background: url('/path/to/user-icon-active.png') no-repeat center;
+  background-size: cover;
+}
+
+.tab-item.active .user-icon-tab {
+  background-image: url('/path/to/user-icon-active.png');
+}
+
+.orange { color: #ff5e00; }
+.grey { color: #aaaaaa; }

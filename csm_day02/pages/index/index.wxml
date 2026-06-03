@@ -1,0 +1,75 @@
+<view class="home-container">
+  
+  <view class="banner-section">
+    <view class="decoration-circle-large"></view>
+    <view class="decoration-circle-small"></view>
+    <text class="banner-title">品质好货 · 天天特惠</text>
+    
+    <view class="indicator-dots">
+      <view class="dot active"></view>
+      <view class="dot"></view>
+      <view class="dot"></view>
+    </view>
+  </view>
+
+  <view class="nav-grid">
+    <view class="nav-item" bindtap="goToMall">
+      <view class="icon-circle"><text class="icon-placeholder">商</text></view>
+      <text class="nav-text">商城</text>
+    </view>
+    <view class="nav-item">
+      <view class="icon-circle"><text class="icon-placeholder">积</text></view>
+      <text class="nav-text">积分</text>
+    </view>
+    <view class="nav-item">
+      <view class="icon-circle"><text class="icon-placeholder">订</text></view>
+      <text class="nav-text">订单</text>
+    </view>
+    <view class="nav-item">
+      <view class="icon-circle"><text class="icon-placeholder">我</text></view>
+      <text class="nav-text">我的</text>
+    </view>
+  </view>
+
+  <view class="section-header">
+    <view class="header-left">
+      <view class="vertical-line"></view>
+      <text class="section-title">服装鞋帽</text>
+    </view>
+    <view class="header-right">
+      <text class="more-text">查看更多</text>
+      <text class="more-arrow">></text>
+    </view>
+  </view>
+
+  <view class="product-list">
+    <view class="product-card">
+      <view class="product-image-container">
+        <image class="product-image" src="/images/image_dress_full.JPG" mode="aspectFill"></image>
+      </view>
+      <view class="product-info">
+        <text class="product-name">女士休闲连衣裙 夏季新款宽松</text>
+        <view class="price-row">
+          <text class="price-symbol">¥</text>
+          <text class="current-price">89</text>
+          <text class="original-price">¥158</text>
+        </view>
+      </view>
+    </view>
+
+    <view class="product-card">
+      <view class="product-image-container">
+        <image class="product-image" src="/images/image_shoes_full.JPG" mode="aspectFill"></image>
+      </view>
+      <view class="product-info">
+        <text class="product-name">男士运动休闲鞋 透气防滑</text>
+        <view class="price-row">
+          <text class="price-symbol">¥</text>
+          <text class="current-price">129</text>
+          <text class="original-price">¥239</text>
+        </view>
+      </view>
+    </view>
+  </view>
+
+</view>

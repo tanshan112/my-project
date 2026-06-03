@@ -1,0 +1,22 @@
+<!--pages/goods_list/goods_list.wxml-->
+<view class="goods-container">
+  <view class="product-list">
+    <view class="product-card" wx:for="{{products}}" wx:key="id">
+      
+      <view class="product-image-container">
+        <image class="product-image" src="{{item.image}}" mode="aspectFill"></image>
+      </view>
+      
+      <view class="product-info">
+        <text class="product-name">{{item.name}}</text>
+        
+        <view class="price-row">
+          <text class="price-symbol">¥</text>
+          <text class="current-price">{{item.price}}</text>
+          <text class="original-price">¥{{item.originalPrice}}</text>
+        </view>
+      </view>
+
+    </view>
+  </view>
+</view>
